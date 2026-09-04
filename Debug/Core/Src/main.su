@@ -1,0 +1,8 @@
+../Core/Src/main.c:67:5:__io_putchar	16	static
+../Core/Src/main.c:75:13:CAN_ConfigFilter	48	static
+../Core/Src/main.c:95:6:CAN_SendFrame	56	static
+../Core/Src/main.c:110:6:HAL_CAN_RxFifo0MsgPendingCallback	80	static
+../Core/Src/main.c:135:5:main	8	static
+../Core/Src/main.c:217:6:SystemClock_Config	88	static
+../Core/Src/main.c:271:6:HAL_TIM_PeriodElapsedCallback	16	static
+../Core/Src/main.c:289:6:Error_Handler	4	static,ignoring_inline_asm

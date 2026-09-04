@@ -1,0 +1,4 @@
+../Core/Src/freertos.c:108:6:MX_FREERTOS_Init	1
+../Core/Src/freertos.c:166:6:StartTaskCanRx	14
+../Core/Src/freertos.c:261:6:StartTaskControl	17
+../Core/Src/freertos.c:381:6:StartTaskReport	5
